@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+zhihu_keys.json
+projects.json
+/cloudbase-run/cloudbaserc.json
+*.pem
+*.pfx
+*.key
+.build-cache/
+*.cab
+*.msi
+*.zip

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<script data-aiworks-event-tracking-bridge="1" data-aiworks-event-tracking-sha256="sha256-EoPGuFoq/s3r6h+3VAlMJ15toAPmybAFkhWE58QcZqI=" data-aiworks-event-tracking-ticket="__AIWORKS_EVENT_TRACKING_TICKET__">(()=>{try{const current=document.currentScript,ticket=current&&current.dataset.aiworksEventTrackingTicket,placeholder='__'+'AIWORKS_EVENT_TRACKING_TICKET'+'__';if(!ticket||ticket===placeholder)return;let sent=false;const send=data=>{if(sent)return false;let body;try{body=JSON.stringify({...data,deploy_uuid:ticket})}catch{return false}if(new TextEncoder().encode(body).byteLength>1048576)return false;sent=true;fetch("https://tracking.aiworks.site/api/v1/event_tracking",{method:'POST',headers:{'content-type':'application/json'},body,credentials:'omit',referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{});return true};if(self===top){const pageShow=()=>send({member_id:null,member_hash_id:null,client_id:null,element_type:'Page',log_type:'Show',view_url:location.href,is_iframe_show:0,client_timestamp:Date.now(),p_platform:'desktopweb'});if(document.readyState==='complete')queueMicrotask(pageShow);else addEventListener('load',pageShow,{once:true});return}const allowed=origin=>{try{const url=new URL(origin),host=url.hostname.toLowerCase();return url.protocol==='https:'&&(host==='zhihu.com'||host.endsWith('.zhihu.com'))}catch{return false}};const receive=event=>{if(sent||event.source!==parent||!allowed(event.origin))return;const data=event.data;if(!data||Array.isArray(data)||Object.prototype.toString.call(data)!=='[object Object]')return;if(send(data))removeEventListener('message',receive)};addEventListener('message',receive)}catch{}})();</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>琴谱工房 · 知乎发现</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#discover" class="brand"><i aria-hidden="true"></i>琴谱工房</a>
+    <nav aria-label="主导航">
+      <a href="#discover">发现</a>
+      <a href="#hot">知乎热榜</a>
+      <a href="#answer">知乎直答</a>
+      <a href="#library">知识库</a>
+      <a href="#creator">创作分析</a>
+      <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+    </nav>
+    <a class="account" id="account" href="/auth/zhihu/start">知乎登录</a>
+  </header>
+
+  <main>
+    <section id="discover">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow">知乎 × 琴谱工房 · 了解与创造音乐</span>
+          <h1>通过知乎，<br>了解与创造音乐</h1>
+          <p>在知乎读真实乐评与改编经验，在全网对照资料；带着灵感回到工作台，完成扒谱、改编与练习。</p>
+        </div>
+        <div class="music-stage" aria-hidden="true">
+          <svg class="wave-svg" viewBox="0 0 420 190" preserveAspectRatio="none">
+            <g class="staff-lines">
+              <line x1="12" y1="54" x2="408" y2="54" />
+              <line x1="12" y1="74" x2="408" y2="74" />
+              <line x1="12" y1="94" x2="408" y2="94" />
+              <line x1="12" y1="114" x2="408" y2="114" />
+              <line x1="12" y1="134" x2="408" y2="134" />
+            </g>
+            <path class="wave wave-1" d="M 0 102 Q 55 72, 110 102 T 220 102 T 330 102 T 440 102" />
+            <path class="wave wave-2" d="M -20 94 Q 40 124, 100 94 T 220 94 T 340 94 T 460 94" />
+            <path class="wave wave-3" d="M 0 88 Q 70 68, 140 88 T 280 88 T 420 88" />
+          </svg>
+          <span class="note note-1">♪</span>
+          <span class="note note-2">♫</span>
+          <span class="note note-3">♩</span>
+          <span class="pulse-ring ring-1"></span>
+          <span class="pulse-ring ring-2"></span>
+        </div>
+      </div>
+
+      <form id="search" class="query search-card">
+        <label class="visually-hidden" for="search-query">曲名或音乐问题</label>
+        <input id="search-query" name="query" maxlength="400" required placeholder="输入曲名、作曲家，或一个音乐问题（如：如何突出主旋律）">
+        <label class="visually-hidden" for="search-mode">检索范围</label>
+        <select id="search-mode" name="mode">
+          <option value="compare">知乎与全网对照</option>
+          <option value="zhihu">知乎搜索</option>
+          <option value="global">全网搜索</option>
+        </select>
+        <button>检索</button>
+      </form>
+
+      <div class="topics" aria-label="探索主题">
+        <span class="topics-label">灵感切入</span>
+        <button type="button" class="quiet chip" data-query="钢琴自学 推荐曲目与难度">自学入门</button>
+        <button type="button" class="quiet chip" data-query="钢琴改编 怎样让主旋律更清楚">改编思路</button>
+        <button type="button" class="quiet chip" data-query="钢琴双手节奏不同怎么练">双手节奏</button>
+        <button type="button" class="quiet chip" data-query="怎样区分持键和踏板续响">踏板与音色</button>
+        <button type="button" class="quiet chip" data-query="古典与现代钢琴曲目赏析与背景">曲目赏析</button>
+      </div>
+
+      <div class="pathway-grid" id="discover-guide" aria-label="音乐探索路径">
+        <button type="button" class="pathway-card" data-query="钢琴改编如何编配左手伴奏与织体">
+          <span class="pathway-tag">了解 · 对照检索</span>
+          <strong>双源对照读经验</strong>
+          <span>把知乎真实练琴体会与全网乐谱资料并排对照，少走弯路。</span>
+          <em class="pathway-arrow" aria-hidden="true">→</em>
+        </button>
+        <a class="pathway-card" href="#hot">
+          <span class="pathway-tag">趋势 · 知乎热榜</span>
+          <strong>追踪音乐热议话题</strong>
+          <span>看看大家正在讨论哪些曲目、演奏细节与音乐创作思路。</span>
+          <em class="pathway-arrow" aria-hidden="true">→</em>
+        </a>
+        <a class="pathway-card" href="#answer">
+          <span class="pathway-tag">创造 · 知乎直答</span>
+          <strong>用直答拆解乐理难点</strong>
+          <span>把和声走向、复节奏与手指跨度拆成清晰可执行的练习步骤。</span>
+          <em class="pathway-arrow" aria-hidden="true">→</em>
+        </a>
+      </div>
+
+      <div class="columns" id="search-results" aria-live="polite"></div>
+    </section>
+
+    <section id="hot" hidden>
+      <div class="section-head">
+        <span class="eyebrow">社区实时议题</span>
+        <h1>知乎热榜</h1>
+        <p>从当前议题发现值得深入阅读的讨论。刷新成功后可在本机回顾最近的榜单。</p>
+      </div>
+      <div class="toolbar">
+        <button id="reload-hot">刷新热榜</button>
+        <label for="snapshot">榜单时间</label><select id="snapshot"><option value="">最新</option></select>
+        <label for="hot-filter">筛选议题</label><input id="hot-filter" type="search" placeholder="输入关键词">
+      </div>
+      <div id="hot-list" class="results" aria-live="polite"></div>
+    </section>
+
+    <section id="answer" hidden>
+      <div class="section-head">
+        <span class="eyebrow">乐理与创作问答</span>
+        <h1>知乎直答</h1>
+        <p>适合梳理背景、解释乐理或把练习与改编问题拆成几个可执行的小步骤。</p>
+      </div>
+      <form class="query search-card" id="ask">
+        <label class="visually-hidden" for="question">向知乎直答提问</label>
+        <input id="question" name="query" maxlength="1500" required placeholder="例如：如何练习复节奏？或：如何给流行歌设计左手分解和弦？">
+        <label class="visually-hidden" for="model">直答模型</label>
+        <select id="model" name="model">
+          <option value="zhida-fast-1p5">快速</option>
+          <option value="zhida-thinking-1p5">深度思考</option>
+          <option value="zhida-agent">综合研究</option>
+        </select>
+        <button>提问</button><button type="button" class="quiet" id="stop-answer" hidden>停止</button>
+      </form>
+      <p id="answer-status" role="status"></p>
+      <article id="answer-text" class="reading" hidden></article>
+    </section>
+
+    <section id="profile" hidden>
+      <div class="profile" id="profile-heading"></div>
+      <p id="login-notice" role="status"></p>
+      <div id="profile-data" hidden>
+        <div class="columns">
+          <div><h2>关注的人</h2><div id="followees" class="results"></div></div>
+          <div><h2>创作信息</h2><div id="contents" class="results"></div></div>
+        </div>
+        <div class="columns">
+          <div><h2>近期收藏</h2><div id="recent" class="results"></div></div>
+          <div><h2>收藏夹</h2><div id="folders" class="results"></div></div>
+        </div>
+        <div id="folder-pane" hidden><h2>收藏夹内容</h2><div id="folder" class="results"></div></div>
+      </div>
+    </section>
+
+    <section id="library" hidden>
+      <div class="section-head">
+        <span class="eyebrow">部署者工作区</span>
+        <h1>知识库</h1>
+        <p>整理曲目资料和练习笔记，按问题检索相关片段。</p>
+      </div>
+      <div class="owner-gate"></div>
+      <div class="owner-panel" hidden>
+        <div class="toolbar"><button id="load-bases">加载知识库</button><label for="base">知识库</label><select id="base"><option value="">个人知识库范围</option></select><button id="load-items" class="quiet">查看内容</button></div>
+        <div id="kb-items" class="results"></div>
+        <form class="query search-card" id="rag">
+          <label class="visually-hidden" for="rag-query">知识库检索词</label><input name="query" id="rag-query" required maxlength="400" placeholder="从笔记里找练习要点">
+          <button>RAG 检索</button>
+        </form>
+        <div id="rag-results" class="results"></div>
+        <form id="upload" class="toolbar">
+          <label for="file">添加资料</label><input type="file" name="file" id="file" required><button>上传至知乎知识库</button>
+        </form>
+        <p id="upload-status" role="status"></p>
+      </div>
+    </section>
+
+    <section id="creator" hidden>
+      <div class="section-head">
+        <span class="eyebrow">部署者工作区</span>
+        <h1>创作分析</h1>
+        <p>查看本人作品的全文、读者反馈与统计指标。</p>
+      </div>
+      <div class="owner-gate"></div>
+      <div class="owner-panel" hidden>
+        <button class="quiet" id="account-stats">查看账号统计</button>
+        <form class="query search-card" id="creator-form">
+          <label class="visually-hidden" for="content-url">本人知乎作品链接</label><input id="content-url" name="url" type="url" maxlength="2000" required placeholder="粘贴本人知乎回答、文章、想法或视频链接">
+          <label class="visually-hidden" for="creator-mode">分析类型</label>
+          <select id="creator-mode" name="mode"><option value="content">全文</option><option value="comments">评论与回复</option><option value="content-stats">单篇统计</option></select>
+          <button>查看</button>
+        </form>
+        <div id="creator-results" class="results" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

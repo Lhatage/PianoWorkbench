@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!zhihu_web.py
+!zhihu_gateway.py
+!zhihu_static
+!zhihu_static/**
